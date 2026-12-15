@@ -1,0 +1,9 @@
+[build]
+  # Install from the lockfile first so the Next.js CLI is present even when
+  # no separate dependency install step has run.
+  command = "npm ci --no-audit --no-fund && npm run build"
+  publish = ".next"
+
+[build.environment]
+  # Next.js 16 requires Node.js 20.9 or later.
+  NODE_VERSION = "22"
